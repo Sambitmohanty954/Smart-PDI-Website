@@ -121,7 +121,6 @@
     </div>
   </header>
 
-  <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true" role="dialog" aria-label="Navigation menu">
     <a class="m-link active" href="#home" data-nav="home">Home</a>
     <a class="m-link" href="#services" data-nav="services">Services</a>
@@ -141,7 +140,6 @@
   </div>
 
   <main>
-    <!-- ================= PAGE 1: HOME ================= -->
     <section id="home" class="hero">
       <div class="hero-video-bg" aria-hidden="true">
         <video class="hero-bg-video" id="heroInspectionVideo" autoplay muted loop playsinline preload="metadata" disablepictureinpicture>
@@ -176,7 +174,6 @@
             </div>
           </div>
 
-          <!-- Indian Vehicle Auto-Slideshow Showcase (SUV, EV, Hatchback, Sedan) -->
           <div class="hero-suv-showcase" id="heroCarShowcase" data-slot="hero" data-kind="product">
             <div class="hero-slide-track" data-keep>
               <img class="hero-slide is-active" src="assets/mahindra-xuv700.png" width="1280" height="720" alt="Mahindra XUV700 Indian SUV inspection" data-cat="SUV" data-name="Mahindra XUV700" />
@@ -199,7 +196,6 @@
           </div>
         </div>
 
-        <!-- 4-Stat Hairline Strip -->
         <div class="stats-strip reveal">
           <div class="stat-item">
             <div class="stat-num num" data-count="1500" data-suffix="+">1,500+</div>
@@ -221,7 +217,6 @@
       </div>
     </section>
 
-    <!-- City Marquee Strip with Pause Control -->
     <figure class="marquee-wrap" data-loop aria-label="Odisha cities served">
       <div class="marquee-viewport">
         <div class="marquee-track">
@@ -232,7 +227,6 @@
       <button class="marquee-toggle" type="button" data-loop-toggle aria-pressed="false">Pause</button>
     </figure>
 
-    <!-- Section: WHAT WE CHECK -->
     <section class="section" id="what-we-check">
       <div class="container">
         <div class="ledger-layout">
@@ -307,7 +301,6 @@
       </div>
     </section>
 
-    <!-- Section: HOW IT WORKS + SAMPLE REPORT -->
     <section class="section section--mid section-band" id="how-it-works">
       <div class="container">
         <div class="section-head reveal">
@@ -359,7 +352,6 @@
             </li>
           </ol>
 
-          <!-- Interactive Sample Report Card -->
           <div class="report-card reveal" aria-label="Sample inspection report">
             <div class="report-top">
               <span class="report-title-label">Sample report</span>
@@ -389,7 +381,6 @@
       </div>
     </section>
 
-    <!-- Section: REAL CATCHES -->
     <section class="section" id="real-catches">
       <div class="container">
         <div class="section-head reveal">
@@ -462,7 +453,6 @@
       </div>
     </section>
 
-    <!-- Section: PACKAGES / PRICING -->
     <section class="section section--tall section-band" id="pricing">
       <div class="pricing-bg-media" aria-hidden="true">
         <img class="pricing-bg-img" src="assets/pricing-inspection-bg.jpg" width="1600" height="1067" alt="" loading="lazy" />
@@ -544,7 +534,6 @@
           </label>
         </div>
 
-        <!-- Bottom Home CTA Banner -->
         <div class="cta-banner reveal">
           <div class="cta-banner-copy">
             <h3>Don't sign the delivery papers before we've seen the car.</h3>
@@ -565,7 +554,6 @@
       </div>
     </section>
 
-    <!-- ================= PAGE 2: SERVICES ================= -->
     <section class="section section--mid" id="services">
       <div class="container">
         <div class="section-head reveal">
@@ -615,7 +603,6 @@
       </div>
     </section>
 
-    <!-- ================= PAGE 3: COVERAGE ================= -->
     <section class="section section-band" id="coverage">
       <div class="container">
         <div class="section-head reveal">
@@ -647,7 +634,6 @@
           </div>
         </div>
 
-        <!-- Coverage Questions FAQ + Showrooms & Dealers -->
         <div class="coverage-lower">
           <div class="reveal">
             <h3 class="faq-heading">Coverage questions</h3>
@@ -689,7 +675,6 @@
       </div>
     </section>
 
-    <!-- ================= PAGE 4: CONTACT & BOOKING ================= -->
     <section class="section section--tall" id="contact">
       <div class="container">
         <div class="section-head reveal">
@@ -744,7 +729,6 @@
             </div>
           </div>
 
-          <!-- Right 2-Step Booking Wizard -->
           <div class="wizard-card reveal">
             <div class="wizard-head">
               <div>
@@ -793,7 +777,6 @@
                 <button class="btn btn-primary wizard-next" type="button" id="nextStepBtn">Continue</button>
               </div>
 
-              <!-- Step 2: You & Instant Dispatch -->
               <div class="wizard-pane" data-pane="2">
                 <div class="form-two">
                   <label class="field">
@@ -858,7 +841,6 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -916,12 +898,10 @@
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button (Desktop) -->
   <a class="wa-fab wa-default" href="https://wa.me/917064292614?text=Hi%20Smart%20Check%20PDI%2C%20I%20want%20to%20book%20a%20car%20inspection." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
     <svg aria-hidden="true"><use href="#i-wa"/></svg>
   </a>
 
-  <!-- Mobile Sticky Bottom Bar (Call Dialpad + Mobile Message + WhatsApp) -->
   <div class="mobile-dock" aria-label="Quick contact actions">
     <a class="btn btn-outline" href="tel:+917064292614">
       <svg aria-hidden="true"><use href="#i-phone"/></svg>Call
@@ -961,7 +941,6 @@
         }, 1900);
       }
 
-      /* 0b. Hero Indian Vehicle Showcase Auto-Slideshow (SUV -> EV -> Hatchback -> Sedan) */
       var showcaseEl = document.getElementById("heroCarShowcase");
       if (showcaseEl) {
         var slides = showcaseEl.querySelectorAll(".hero-slide");
@@ -1005,7 +984,6 @@
         }
       }
 
-      /* 1. Mobile Menu Toggle + Escape & Focus Return */
       var menuToggle = document.getElementById("menuToggle");
       var mobileDrawer = document.getElementById("mobileDrawer");
 
@@ -1052,7 +1030,6 @@
       }
       window.addEventListener("resize", handleDesktopResize);
 
-      /* 2. Scroll Progress (scaleX), Header Scroll State & Scroll-Spy Active Nav */
       var progressEl = document.getElementById("scrollProgress");
       var headerEl = document.querySelector(".site-header");
       var heroEl = document.getElementById("home");
@@ -1088,7 +1065,6 @@
       window.addEventListener("resize", updateScroll, { passive: true });
       updateScroll();
 
-      /* Helper: WAI-ARIA Tablist Arrow-Key Wiring */
       function wireTablist(tabs, onSelect) {
         var list = Array.prototype.slice.call(tabs);
         list.forEach(function (tab, idx) {
@@ -1118,7 +1094,6 @@
         }
       }
 
-      /* 3B. Interactive What-We-Check Ledger (Smooth Accordion), Stepper & Real Catches */
       document.querySelectorAll(".ledger-trigger").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var item = btn.closest(".ledger-item");
@@ -1154,7 +1129,6 @@
         });
       });
 
-      /* 4. Interactive Sample Report Tabs & Expandable Inspector Notes */
       var REPORTS = {
         new: {
           vehicle: "Tata Nexon EV 2024, Red, Electric",
@@ -1226,7 +1200,6 @@
       });
       renderReport("new");
 
-      /* 5. Services 200+ Point Forensic Checkpoint Explorer */
       var CHECKLISTS = {
         mechanical: {
           label: "Mechanical · 46 checks",

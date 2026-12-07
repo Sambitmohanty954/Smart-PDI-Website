@@ -1,6 +1,5 @@
 
 :root {
-    /* Brand Palette matched to Smart Check PDI Logo (#1b242f Charcoal + #0084f4 Electric Azure) */
     --color-paper: #0b1017;
     --color-paper-2: #111823;
     --color-paper-3: #161f2d;
@@ -57,7 +56,6 @@
     --shadow-card: 0 12px 32px oklch(10% 0.02 250 / 0.35);
     --shadow-header: 0 2px 12px oklch(10% 0.02 250 / 0.25);
 
-    /* Typography */
     --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
     --font-display: "Barlow Condensed", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
     --font-outlier: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -77,7 +75,6 @@
     --tracking-display: -0.015em;
     --display-weight: 700;
 
-    /* Spacing Scale (strict 4px multiples) */
     --space-3xs: 2px;
     --space-2xs: 4px;
     --space-xs: 8px;
@@ -89,7 +86,6 @@
     --space-3xl: 96px;
     --space-4xl: 144px;
 
-    /* Layout & Rhythm */
     --container: 1440px;
     --gutter: 64px;
     --gap-columns: 32px;
@@ -103,7 +99,6 @@
     --radius-lg: 16px;
     --radius-pill: 999px;
 
-    /* Motion */
     --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
     --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
     --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
